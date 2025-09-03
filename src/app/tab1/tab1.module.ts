@@ -7,6 +7,9 @@ import { ExploreContainerComponentModule } from '../explore-container/explore-co
 
 import { Tab1PageRoutingModule } from './tab1-routing.module';
 
+
+import { Device } from '@awesome-cordova-plugins/device/ngx';
+
 @NgModule({
   imports: [
     IonicModule,
@@ -15,6 +18,7 @@ import { Tab1PageRoutingModule } from './tab1-routing.module';
     ExploreContainerComponentModule,
     Tab1PageRoutingModule
   ],
-  declarations: [Tab1Page]
+  declarations: [Tab1Page],
+  providers: [Device]   
 })
 export class Tab1PageModule {}
